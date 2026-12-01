@@ -1,0 +1,1 @@
+import"../chunks/DTKrmsQQ.js";import"../chunks/sBx5TIV-.js";import{Q as e,Z as t,s as n}from"../chunks/BuIgj3Ht.js";import{t as r}from"../chunks/DSZhrlGL.js";import{t as i}from"../chunks/ByKJquRZ.js";function a(a,o){e(o,!1),n(),r(a,{get url(){return i.discord.url}}),t()}export{a as component};

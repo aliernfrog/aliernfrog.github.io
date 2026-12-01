@@ -1,0 +1,1 @@
+import"../chunks/DTKrmsQQ.js";import"../chunks/sBx5TIV-.js";import"../chunks/BuIgj3Ht.js";import{t as e}from"../chunks/DSZhrlGL.js";function t(t){e(t,{url:`/posts/android-data-access`})}export{t as component};

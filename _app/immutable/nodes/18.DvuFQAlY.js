@@ -1,0 +1,1 @@
+import"../chunks/DTKrmsQQ.js";import"../chunks/sBx5TIV-.js";import"../chunks/BuIgj3Ht.js";import{t as e}from"../chunks/DSZhrlGL.js";function t(t){e(t,{url:`https://github.com/aliernfrog/pf-tool/releases/latest/download/pftool.apk`})}export{t as component};
