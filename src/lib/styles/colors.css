@@ -1,20 +1,20 @@
 :root {
 	--surface: #200019;
-	--surface-filter: brightness(0) saturate(100%) invert(13%) sepia(18%) saturate(1013%) hue-rotate(269deg) brightness(90%) contrast(117%);
+	--surface-filter: brightness(0) saturate(100%) invert(8%) sepia(43%) saturate(1142%) hue-rotate(263deg) brightness(95%) contrast(112%);
 	--onSurface: #fa9df4;
-	--onSurface-filter: brightness(0) saturate(100%) invert(83%) sepia(99%) saturate(1414%) hue-rotate(255deg) brightness(97%) contrast(100%);
+	--onSurface-filter: brightness(0) saturate(100%) invert(88%) sepia(36%) saturate(3754%) hue-rotate(220deg) brightness(102%) contrast(96%);
 	--surfaceContainer: #300029;
-	--surfaceContainer-filter: brightness(0) saturate(100%) invert(11%) sepia(12%) saturate(5448%) hue-rotate(271deg) brightness(96%) contrast(113%);
+	--surfaceContainer-filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(3061%) hue-rotate(260deg) brightness(97%) contrast(113%);
 	--primary: #ff97cd;
-	--primary-filter: brightness(0) saturate(100%) invert(68%) sepia(42%) saturate(570%) hue-rotate(290deg) brightness(101%) contrast(101%);
+	--primary-filter: brightness(0) saturate(100%) invert(66%) sepia(12%) saturate(1423%) hue-rotate(281deg) brightness(104%) contrast(101%);
 	--onPrimary: #593347;
-	--onPrimary-filter: brightness(0) saturate(100%) invert(23%) sepia(23%) saturate(741%) hue-rotate(277deg) brightness(94%) contrast(96%);
+	--onPrimary-filter: brightness(0) saturate(100%) invert(23%) sepia(13%) saturate(1228%) hue-rotate(282deg) brightness(98%) contrast(95%);
 	--secondary: #00bc4a;
-	--secondary-filter: brightness(0) saturate(100%) invert(50%) sepia(32%) saturate(6529%) hue-rotate(117deg) brightness(102%) contrast(101%);
+	--secondary-filter: brightness(0) saturate(100%) invert(44%) sepia(74%) saturate(1904%) hue-rotate(113deg) brightness(99%) contrast(100%);
 	--onSecondary: #d1ffe3;
-	--onSecondary-filter: brightness(0) saturate(100%) invert(89%) sepia(32%) saturate(184%) hue-rotate(84deg) brightness(101%) contrast(100%);
+	--onSecondary-filter: brightness(0) saturate(100%) invert(94%) sepia(12%) saturate(664%) hue-rotate(74deg) brightness(105%) contrast(100%);
 	--error: #dd0101;
-	--error-filter: brightness(0) saturate(100%) invert(12%) sepia(62%) saturate(7444%) hue-rotate(358deg) brightness(89%) contrast(113%);
+	--error-filter: brightness(0) saturate(100%) invert(10%) sepia(98%) saturate(5664%) hue-rotate(3deg) brightness(95%) contrast(107%);
 	--onError: #ffffff;
-	--onError-filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%) hue-rotate(300deg) brightness(108%) contrast(100%);
+	--onError-filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7487%) hue-rotate(121deg) brightness(110%) contrast(99%);
 }
