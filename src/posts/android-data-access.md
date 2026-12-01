@@ -1,7 +1,7 @@
 ---
 title: Android/data access
 date: 2023-12-10T12:00Z
-updated: 2025-07-19T21:00Z
+updated: 2026-12-01T19:00Z
 description: Solutions for accessing Android/data folder on Android 11+
 ---
 
@@ -20,14 +20,22 @@ In some cases, users can uninstall updates of the Files (DocumentsUI) app, and r
 To do this: `Device settings > Apps > All apps/Manage apps > Files (the one with the blue icon, name depends on language) > Uninstall updates`. The app may be hidden from this list by default, in this case look for an option to un-hide system apps.
 Note that these steps may vary depending on your device.
 
-## Method 3: Use [Shizuku](https://shizuku.rikka.app/) with [ZArchiver (proprietary)](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
-[Shizuku](https://shizuku.rikka.app/) is an app which lets other apps elevate their permissions with ADB Wireless Debugging or Root access.
-[ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) can be configured to use permissions from Shizuku: `ZArchiver settings > Root > Root type > Shizuku`.
+## Method 3: Use [Shizuku](https://github.com/thedjchi/Shizuku) with [ZArchiver (proprietary)](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver)
+[Shizuku](https://github.com/thedjchi/Shizuku) is an app which lets other apps elevate their permissions with ADB Wireless Debugging or Root access.
+[ZArchiver](https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver) can be configured to use permissions from Shizuku: `ZArchiver settings > Root > Root type > Shizuku`
+<br><sub style="opacity:70%;">
+  [Official version](https://shizuku.rikka.app/) of Shizuku has stale development and has not been updated in over a year.<br>
+  Some issues with Android 17 or MediaTek devices remain unresolved.<br>
+  Because of this, it is recommended to switch to a fork such as [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku). More forks can be found on [this](https://github.com/timschneeb/awesome-shizuku#shizuku-implementations) list.<br>
+  Links in this post point to thedjchi's fork.
+</sub>
 
 ## Method 4: Connect device to a PC with USB or ADB
 Android/data can be accessed on a PC when the device is connected via ADB or USB.
 For USB, selecting "file management" option is required after connecting the device.
 For ADB, commands such as `adb pull` and `adb push` can be used. I do not know if there are GUI apps for this.
+
+-----
 
 # For LAC or Polyfield
 ### LAC
