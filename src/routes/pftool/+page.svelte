@@ -6,6 +6,10 @@
   
   const downloadLink = "https://github.com/aliernfrog/pf-tool/releases/latest/download/pftool.apk";
   const source = "aliernfrog/pf-tool";
+  const minSdk21Version = {
+    name: "v2.2.5",
+    link: "https://github.com/aliernfrog/pf-tool/releases/download/v2.2.5/pftool.apk"
+  }
   
   const pfLink = "https://play.google.com/store/apps/details?id=com.MA.Polyfield";
 </script>
@@ -22,9 +26,10 @@
         label="Download"
         icon="icons/download.svg" />
     </a><br />
-    <div style:margin-top="12px">
+    <div style:margin-top="4px">
       <p1 style:font-size="0.7rem">
-        At least Android 5 is required
+        At least Android 7 is required<br>
+        For Android 5 and 6: <a class="fancya" href={minSdk21Version.link}>{minSdk21Version.name}</a>
       </p1>
     </div>
   </div>

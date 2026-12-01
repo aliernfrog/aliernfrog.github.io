@@ -1,12 +1,15 @@
 <script>
   import BottomSpacer from "$lib/ui/components/BottomSpacer.svelte";
   import FilledButton from "$lib/ui/components/FilledButton.svelte";
-  import OutlinedButton from "$lib/ui/components/OutlinedButton.svelte";
   import FancyTopBar from "$lib/ui/widgets/FancyTopBar.svelte";
   import GitHubRepo from "$lib/ui/widgets/GitHubRepo.svelte";
   
   const downloadLink = "https://github.com/aliernfrog/lac-tool/releases/latest/download/lactool.apk";
   const source = "aliernfrog/lac-tool";
+  const minSdk21Version = {
+    name: "v4.2.4",
+    link: "https://github.com/aliernfrog/lac-tool/releases/download/v4.2.4/lactool.apk"
+  }
   
   const legacyDownloadLink = "https://github.com/aliernfrog/lac-tool-legacy/releases/latest/download/lactool-legacy.apk";
   const legacySource = "aliernfrog/lac-tool-legacy";
@@ -21,20 +24,16 @@
   showHomeButton
   colors={[ "#1f2d41", "#6c7b81" ]}>
   <div style:margin-top="12px" style:text-align="right">
-    <a href={legacyDownloadLink}>
-      <OutlinedButton
-        label="Legacy"
-        icon="icons/download.svg" />
-    </a>
     <a href={downloadLink}>
       <FilledButton
         label="Download"
         icon="icons/download.svg" />
     </a><br />
-    <div style:margin-top="12px">
+    <div style:margin-top="4px">
       <p1 style:font-size="0.7rem">
-        At least Android 5 is required for the latest version<br />
-        Legacy version only supports Android 4.3
+        At least Android 7 is required<br>
+        For Android 5 and 6: <a class="fancya" href={minSdk21Version.link}>{minSdk21Version.name}</a><br>
+        For Android 4.3 and 4.4: <a class="fancya" href={legacyDownloadLink}>LAC Tool Legacy</a>
       </p1>
     </div>
   </div>
